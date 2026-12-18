@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/redoubot67/Documents/tp_bussy/build/Debug/cmake_install.cmake",
+		"/home/redoubot67/Documents/tp_bussy/build/Debug/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

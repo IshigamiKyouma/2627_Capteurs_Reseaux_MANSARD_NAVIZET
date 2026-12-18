@@ -1,0 +1,7 @@
+/home/redoubot67/Documents/tp_bussy/Core/Src/main.c:74:1:__io_putchar	16	static
+/home/redoubot67/Documents/tp_bussy/Core/Src/main.c:89:5:main	376	static
+/home/redoubot67/Documents/tp_bussy/Core/Src/main.c:192:6:SystemClock_Config	96	static
+/home/redoubot67/Documents/tp_bussy/Core/Src/main.c:237:13:MX_I2C1_Init	8	static
+/home/redoubot67/Documents/tp_bussy/Core/Src/main.c:285:13:MX_USART2_UART_Init	8	static
+/home/redoubot67/Documents/tp_bussy/Core/Src/main.c:320:13:MX_GPIO_Init	16	static
+/home/redoubot67/Documents/tp_bussy/Core/Src/main.c:343:6:Error_Handler	4	static,ignoring_inline_asm

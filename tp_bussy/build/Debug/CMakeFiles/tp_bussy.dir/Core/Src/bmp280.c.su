@@ -1,0 +1,6 @@
+/home/redoubot67/Documents/tp_bussy/Core/Src/bmp280.c:32:6:is_BMP280	24	static
+/home/redoubot67/Documents/tp_bussy/Core/Src/bmp280.c:40:6:bmp_config	24	static
+/home/redoubot67/Documents/tp_bussy/Core/Src/bmp280.c:58:6:bmp280_read_calib_temp	24	static
+/home/redoubot67/Documents/tp_bussy/Core/Src/bmp280.c:70:6:bmp280_read_calib_press	48	static
+/home/redoubot67/Documents/tp_bussy/Core/Src/bmp280.c:89:9:get_value_temp	32	static
+/home/redoubot67/Documents/tp_bussy/Core/Src/bmp280.c:106:10:get_value_press	48	static
